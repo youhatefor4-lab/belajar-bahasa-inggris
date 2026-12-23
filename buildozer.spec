@@ -10,6 +10,6 @@ orientation = portrait
 android.api = 28
 android.minapi = 21
 android.ndk = 19c
-android.accept_sdk_license =True
+android.accept_sdk_license = True
 [buildozer]
 log_level = 2

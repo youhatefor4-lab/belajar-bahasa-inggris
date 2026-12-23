@@ -3,9 +3,9 @@ from kivy.app import App
 from kivy.uix.boxlayout import BoxLayout
 from kivy.uix.label import Label
 from kivy.uix.button import Button
-from kivy.uix.radiobutton import RadioButton
 from kivy.uix.gridlayout import GridLayout
 from kivy.uix.popup import Popup
+from kivy.uix.togglebutton import ToggleButton
 import random
 
 # Bank soal bahasa Inggris
@@ -70,7 +70,7 @@ class EnglishQuiz(BoxLayout):
         self.options_layout = GridLayout(cols=1, spacing=10)
         self.radio_buttons = []
         for opt in ["A", "B", "C", "D"]:
-            btn = RadioButton(group="jawaban", font_size=16)
+            btn = ToggleButton(group="jawaban", font_size=16)
             btn.bind(on_release=lambda b, pilihan=opt: self.pilih_jawaban(pilihan))
             self.radio_buttons.append(btn)
             self.options_layout.add_widget(btn)
@@ -98,7 +98,7 @@ class EnglishQuiz(BoxLayout):
             )
             for i, btn in enumerate(self.radio_buttons):
                 btn.text = soal["options"][i]
-                btn.active = False
+                btn.state = "normal"
             self.selected = None
         else:
             self.tampilkan_hasil()
