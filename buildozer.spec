@@ -5,7 +5,8 @@ package.domain = org.jamil
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0.0
-requirements = python3,kivy==2.3.1
+# Keep p4a's pip-only dependency as a universal Python wheel for Android installs.
+requirements = python3,kivy==2.3.1,charset-normalizer==3.3.2
 icon.filename = assets/app_icon.png
 orientation = portrait
 fullscreen = 0

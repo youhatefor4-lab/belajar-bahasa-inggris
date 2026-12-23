@@ -26,6 +26,8 @@ buildozer android debug
 
 Konfigurasi menggunakan python-for-android `v2026.05.09`, Android target API
 35, minimum API 24, dan NDK r28c. Kivy dipatok pada versi stabil 2.3.1.
+`charset-normalizer` dipatok ke 3.3.2 agar p4a memakai wheel Python universal
+yang dapat dipasang untuk Android.
 `assets/app_icon.png` adalah ikon aplikasi.
 
 ## Menjalankan tes
