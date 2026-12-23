@@ -18,7 +18,7 @@ sumber tersebut saat diminta oleh Android.
 
 Untuk build lokal pada Linux, gunakan Python 3.12, Java 17, Android SDK command
 line tools, dan paket sistem yang diperlukan Buildozer. Setelah memasang
-Buildozer 1.6.0 serta Cython 3.0.11, jalankan:
+Buildozer 1.6.0 serta Cython 0.29.37, jalankan:
 
 ```sh
 buildozer android debug
