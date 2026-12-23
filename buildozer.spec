@@ -1,15 +1,24 @@
 [app]
-title = Belajar Bahasa Inggris
-package.name = belajarbahasa
+title = English for Intermediate
+package.name = englishintermediate
 package.domain = org.jamil
 source.dir = .
-version = 0.1
-requirements = python3, kivy==2.3.1
-p4a.branch = v2024.01.21
+source.include_exts = py,png,jpg,kv,atlas
+version = 1.0.0
+requirements = python3,kivy==2.3.1
+icon.filename = assets/app_icon.png
 orientation = portrait
-android.api = 28
-android.minapi = 21
-android.ndk = 25b
+fullscreen = 0
+
+android.api = 35
+android.minapi = 24
+android.ndk = 28c
+android.archs = arm64-v8a, armeabi-v7a
 android.accept_sdk_license = True
+android.allow_backup = False
+android.presplash_color = #14243A
+
+p4a.branch = v2026.05.09
+
 [buildozer]
 log_level = 2
